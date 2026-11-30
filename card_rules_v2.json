@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-23T19:58:30.474963+00:00",
-  "next_check_at": "2026-11-30T19:58:30.474963+00:00",
+  "checked_at": "2026-11-30T20:59:02.553196+00:00",
+  "next_check_at": "2026-12-07T20:59:02.553196+00:00",
   "rules_verified": false,
   "cards": [
     {
@@ -10,8 +10,8 @@
       "source_urls": [
         "https://www.bleap.finance/pt-pt/legal-agreements/cashback-terms-and-conditions"
       ],
-      "checked_at": "2026-11-23T19:58:30.474963+00:00",
-      "last_success_at": "2026-11-23T19:58:30.474963+00:00",
+      "checked_at": "2026-11-30T20:59:02.553196+00:00",
+      "last_success_at": "2026-11-30T20:59:02.553196+00:00",
       "status": "ok",
       "source_changed": false,
       "benefits": [
@@ -29,16 +29,17 @@
       "source_urls": [
         "https://www.okx.com/pt-pt/help/okx-card-eea-ongoing-cashback-faq"
       ],
-      "checked_at": "2026-11-23T19:58:30.474963+00:00",
+      "checked_at": "2026-11-30T20:59:02.553196+00:00",
       "last_success_at": "2026-11-23T19:58:30.474963+00:00",
-      "status": "ok",
+      "status": "error",
       "source_changed": false,
       "benefits": [
         "Nao VIP: 2%, ate 50 EUR de cashback por mes civil.",
         "Apenas compras financiadas em USDG; recompensa em USDG. Niveis VIP, MCC excluidos e elegibilidade devem ser confirmados na app OKX."
       ],
       "promotions": [],
-      "source_sha256": "73706484e072e52610867c41ef6d8e114b59acf4e11e448294c6a02fa573d6b4"
+      "source_sha256": "73706484e072e52610867c41ef6d8e114b59acf4e11e448294c6a02fa573d6b4",
+      "error": "Formato das condicoes alterado; e necessaria revisao da fonte."
     },
     {
       "id": "bybit",
@@ -46,8 +47,8 @@
       "source_urls": [
         "https://www.bybit.eu/en-EU/learn/bybit-card/bybit-card-earn-passive-income-eu"
       ],
-      "checked_at": "2026-11-23T19:58:30.474963+00:00",
-      "last_success_at": "2026-11-23T19:58:30.474963+00:00",
+      "checked_at": "2026-11-30T20:59:02.553196+00:00",
+      "last_success_at": "2026-11-30T20:59:02.553196+00:00",
       "status": "ok",
       "source_changed": false,
       "benefits": [
@@ -68,8 +69,8 @@
       "source_urls": [
         "https://www.kast.xyz/en/membership"
       ],
-      "checked_at": "2026-11-23T19:58:30.474963+00:00",
-      "last_success_at": "2026-11-23T19:58:30.474963+00:00",
+      "checked_at": "2026-11-30T20:59:02.553196+00:00",
+      "last_success_at": "2026-11-30T20:59:02.553196+00:00",
       "status": "ok",
       "source_changed": false,
       "benefits": [
@@ -92,8 +93,8 @@
       "source_urls": [
         "https://www.curve.com/legal/curve-rewards-and-cash/"
       ],
-      "checked_at": "2026-11-23T19:58:30.474963+00:00",
-      "last_success_at": "2026-11-23T19:58:30.474963+00:00",
+      "checked_at": "2026-11-30T20:59:02.553196+00:00",
+      "last_success_at": "2026-11-30T20:59:02.553196+00:00",
       "status": "ok",
       "source_changed": false,
       "benefits": [
@@ -109,8 +110,8 @@
       "source_urls": [
         "https://www.acp.pt/assistencia/descontos-e-poupanca/descontos-em-destaque/desconto-no-pingo-doce"
       ],
-      "checked_at": "2026-11-23T19:58:30.474963+00:00",
-      "last_success_at": "2026-11-23T19:58:30.474963+00:00",
+      "checked_at": "2026-11-30T20:59:02.553196+00:00",
+      "last_success_at": "2026-11-30T20:59:02.553196+00:00",
       "status": "ok",
       "source_changed": true,
       "benefits": [
@@ -118,7 +119,7 @@
         "Desconto pre-pago, nao cashback bancario. Requer ser socio ACP; quota, validade, locais e meios de pagamento nas condicoes oficiais."
       ],
       "promotions": [],
-      "source_sha256": "da04dd411b661d1a622deaa8ec87bb5e68565a45fa2d9bc4902198b95e4cca4e"
+      "source_sha256": "e01447eff32817555a9b37faa8bacbf78c5fc13b320b9a78d9f01466c6535355"
     },
     {
       "id": "wizink-benfica",
@@ -126,8 +127,8 @@
       "source_urls": [
         "https://www.wizink.pt/public/cartao-benfica"
       ],
-      "checked_at": "2026-11-23T19:58:30.474963+00:00",
-      "last_success_at": "2026-11-23T19:58:30.474963+00:00",
+      "checked_at": "2026-11-30T20:59:02.553196+00:00",
+      "last_success_at": "2026-11-30T20:59:02.553196+00:00",
       "status": "ok",
       "source_changed": false,
       "benefits": [
@@ -154,8 +155,8 @@
         "https://www.wizink.pt/public/cartoes-de-credito/wizink-rewards",
         "https://www.wizink.pt/"
       ],
-      "checked_at": "2026-11-23T19:58:30.474963+00:00",
-      "last_success_at": "2026-11-23T19:58:30.474963+00:00",
+      "checked_at": "2026-11-30T20:59:02.553196+00:00",
+      "last_success_at": "2026-11-30T20:59:02.553196+00:00",
       "status": "ok",
       "source_changed": true,
       "benefits": [
@@ -172,7 +173,7 @@
           "expires_on": "2026-12-31"
         }
       ],
-      "source_sha256": "409e05e0b6a36b92c6ed0b1b7b54f91f9e797d34c4c1c4e7909383fe4313f198"
+      "source_sha256": "2a45ac8c3bad7e0d5a63a0ae163b00eea74101d050c87aeec0ed92cd50f92a03"
     },
     {
       "id": "unibanco",
@@ -180,8 +181,8 @@
       "source_urls": [
         "https://www.unibanco.pt/cartoes/cartao-de-credito/"
       ],
-      "checked_at": "2026-11-23T19:58:30.474963+00:00",
-      "last_success_at": "2026-11-23T19:58:30.474963+00:00",
+      "checked_at": "2026-11-30T20:59:02.553196+00:00",
+      "last_success_at": "2026-11-30T20:59:02.553196+00:00",
       "status": "ok",
       "source_changed": false,
       "benefits": [
@@ -203,8 +204,8 @@
       "source_urls": [
         "https://www.cetelem.pt/cartao-de-credito-black"
       ],
-      "checked_at": "2026-11-23T19:58:30.474963+00:00",
-      "last_success_at": "2026-11-23T19:58:30.474963+00:00",
+      "checked_at": "2026-11-30T20:59:02.553196+00:00",
+      "last_success_at": "2026-11-30T20:59:02.553196+00:00",
       "status": "ok",
       "source_changed": false,
       "benefits": [
@@ -221,7 +222,7 @@
         "https://help.revolut.com/en-PT/help/revpoints/what-is-revpoints/question-how-to-earn-revpoints/",
         "https://help.revolut.com/en-PT/help/revpoints/what-is-revpoints/question-how-can-i-redeem-my-revpoints/"
       ],
-      "checked_at": "2026-11-23T19:58:30.474963+00:00",
+      "checked_at": "2026-11-30T20:59:02.553196+00:00",
       "last_success_at": null,
       "status": "error",
       "source_changed": false,
@@ -236,7 +237,7 @@
       "source_urls": [
         "https://support.traderepublic.com/en-pt/3050-What-is-Saveback"
       ],
-      "checked_at": "2026-11-23T19:58:30.474963+00:00",
+      "checked_at": "2026-11-30T20:59:02.553196+00:00",
       "last_success_at": null,
       "status": "error",
       "source_changed": false,
@@ -251,8 +252,8 @@
       "source_urls": [
         "https://helpcentre.trading212.com/hc/en-us/articles/35948436017053-How-does-212-Card-cashback-work"
       ],
-      "checked_at": "2026-11-23T19:58:30.474963+00:00",
-      "last_success_at": "2026-11-23T19:58:30.474963+00:00",
+      "checked_at": "2026-11-30T20:59:02.553196+00:00",
+      "last_success_at": "2026-11-30T20:59:02.553196+00:00",
       "status": "ok",
       "source_changed": false,
       "benefits": [
@@ -273,10 +274,10 @@
       "source_urls": [
         "https://universo.pt/cartao-de-credito-universo/"
       ],
-      "checked_at": "2026-11-23T19:58:30.474963+00:00",
-      "last_success_at": "2026-11-23T19:58:30.474963+00:00",
+      "checked_at": "2026-11-30T20:59:02.553196+00:00",
+      "last_success_at": "2026-11-30T20:59:02.553196+00:00",
       "status": "ok",
-      "source_changed": true,
+      "source_changed": false,
       "benefits": [
         "Universo+: 5% no Continente e Meu Super; 1% nas restantes compras elegiveis, incluindo supermercados como Pingo Doce. Limite conjunto: 10 EUR/mes.",
         "Recompensa em saldo Cartao Continente, nao dinheiro em conta. Requer Cartao Continente associado e pagamento na modalidade Fim do Mes.",
