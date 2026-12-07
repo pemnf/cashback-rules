@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-30T20:59:02.553196+00:00",
-  "next_check_at": "2026-12-07T20:59:02.553196+00:00",
+  "checked_at": "2026-12-07T21:34:00.558017+00:00",
+  "next_check_at": "2026-12-14T21:34:00.558017+00:00",
   "rules_verified": false,
   "cards": [
     {
@@ -10,9 +10,9 @@
       "source_urls": [
         "https://www.bleap.finance/pt-pt/legal-agreements/cashback-terms-and-conditions"
       ],
-      "checked_at": "2026-11-30T20:59:02.553196+00:00",
+      "checked_at": "2026-12-07T21:34:00.558017+00:00",
       "last_success_at": "2026-11-30T20:59:02.553196+00:00",
-      "status": "ok",
+      "status": "error",
       "source_changed": false,
       "benefits": [
         "Base: 1% em USDC, sobre ate 600 EUR por compra e 3,000 EUR de compras por mes.",
@@ -21,7 +21,8 @@
         "Curve excluido; restantes exclusoes e limites por comerciante nas condicoes oficiais."
       ],
       "promotions": [],
-      "source_sha256": "7aa7e6fe86a76c4dbc6192e631cd36fb68af38c39ac08bf3c98ce137b521e7d6"
+      "source_sha256": "7aa7e6fe86a76c4dbc6192e631cd36fb68af38c39ac08bf3c98ce137b521e7d6",
+      "error": "Nao foi possivel consultar a fonte oficial."
     },
     {
       "id": "okx",
@@ -29,17 +30,16 @@
       "source_urls": [
         "https://www.okx.com/pt-pt/help/okx-card-eea-ongoing-cashback-faq"
       ],
-      "checked_at": "2026-11-30T20:59:02.553196+00:00",
-      "last_success_at": "2026-11-23T19:58:30.474963+00:00",
-      "status": "error",
-      "source_changed": false,
+      "checked_at": "2026-12-07T21:34:00.558017+00:00",
+      "last_success_at": "2026-12-07T21:34:00.558017+00:00",
+      "status": "ok",
+      "source_changed": true,
       "benefits": [
         "Nao VIP: 2%, ate 50 EUR de cashback por mes civil.",
         "Apenas compras financiadas em USDG; recompensa em USDG. Niveis VIP, MCC excluidos e elegibilidade devem ser confirmados na app OKX."
       ],
       "promotions": [],
-      "source_sha256": "73706484e072e52610867c41ef6d8e114b59acf4e11e448294c6a02fa573d6b4",
-      "error": "Formato das condicoes alterado; e necessaria revisao da fonte."
+      "source_sha256": "d504a3ea69dcf76094e7a7b1ae61b035176746a59708cb4c64a892637cb1d8fe"
     },
     {
       "id": "bybit",
@@ -47,8 +47,8 @@
       "source_urls": [
         "https://www.bybit.eu/en-EU/learn/bybit-card/bybit-card-earn-passive-income-eu"
       ],
-      "checked_at": "2026-11-30T20:59:02.553196+00:00",
-      "last_success_at": "2026-11-30T20:59:02.553196+00:00",
+      "checked_at": "2026-12-07T21:34:00.558017+00:00",
+      "last_success_at": "2026-12-07T21:34:00.558017+00:00",
       "status": "ok",
       "source_changed": false,
       "benefits": [
@@ -69,9 +69,9 @@
       "source_urls": [
         "https://www.kast.xyz/en/membership"
       ],
-      "checked_at": "2026-11-30T20:59:02.553196+00:00",
+      "checked_at": "2026-12-07T21:34:00.558017+00:00",
       "last_success_at": "2026-11-30T20:59:02.553196+00:00",
-      "status": "ok",
+      "status": "error",
       "source_changed": false,
       "benefits": [
         "Standard: 1.5% em USD, sobre ate 2,000 USD de compras elegiveis por mes. Sem anuidade de plano.",
@@ -85,7 +85,8 @@
           "expires_on": "2026-11-30"
         }
       ],
-      "source_sha256": "88bdd1614ae86ce8ccab5d87da99c68d2f89d21e54352a440ff5c9650cea11c0"
+      "source_sha256": "88bdd1614ae86ce8ccab5d87da99c68d2f89d21e54352a440ff5c9650cea11c0",
+      "error": "Formato das condicoes alterado; e necessaria revisao da fonte."
     },
     {
       "id": "curve",
@@ -93,8 +94,8 @@
       "source_urls": [
         "https://www.curve.com/legal/curve-rewards-and-cash/"
       ],
-      "checked_at": "2026-11-30T20:59:02.553196+00:00",
-      "last_success_at": "2026-11-30T20:59:02.553196+00:00",
+      "checked_at": "2026-12-07T21:34:00.558017+00:00",
+      "last_success_at": "2026-12-07T21:34:00.558017+00:00",
       "status": "ok",
       "source_changed": false,
       "benefits": [
@@ -110,8 +111,8 @@
       "source_urls": [
         "https://www.acp.pt/assistencia/descontos-e-poupanca/descontos-em-destaque/desconto-no-pingo-doce"
       ],
-      "checked_at": "2026-11-30T20:59:02.553196+00:00",
-      "last_success_at": "2026-11-30T20:59:02.553196+00:00",
+      "checked_at": "2026-12-07T21:34:00.558017+00:00",
+      "last_success_at": "2026-12-07T21:34:00.558017+00:00",
       "status": "ok",
       "source_changed": true,
       "benefits": [
@@ -119,7 +120,7 @@
         "Desconto pre-pago, nao cashback bancario. Requer ser socio ACP; quota, validade, locais e meios de pagamento nas condicoes oficiais."
       ],
       "promotions": [],
-      "source_sha256": "e01447eff32817555a9b37faa8bacbf78c5fc13b320b9a78d9f01466c6535355"
+      "source_sha256": "ee27ebfc5daa312d2587d02f736dd8082b874d2f00a7f6b097ca10a05845ef56"
     },
     {
       "id": "wizink-benfica",
@@ -127,8 +128,8 @@
       "source_urls": [
         "https://www.wizink.pt/public/cartao-benfica"
       ],
-      "checked_at": "2026-11-30T20:59:02.553196+00:00",
-      "last_success_at": "2026-11-30T20:59:02.553196+00:00",
+      "checked_at": "2026-12-07T21:34:00.558017+00:00",
+      "last_success_at": "2026-12-07T21:34:00.558017+00:00",
       "status": "ok",
       "source_changed": false,
       "benefits": [
@@ -155,10 +156,10 @@
         "https://www.wizink.pt/public/cartoes-de-credito/wizink-rewards",
         "https://www.wizink.pt/"
       ],
-      "checked_at": "2026-11-30T20:59:02.553196+00:00",
-      "last_success_at": "2026-11-30T20:59:02.553196+00:00",
+      "checked_at": "2026-12-07T21:34:00.558017+00:00",
+      "last_success_at": "2026-12-07T21:34:00.558017+00:00",
       "status": "ok",
-      "source_changed": true,
+      "source_changed": false,
       "benefits": [
         "Cada 1 EUR em compras vale 1 ponto(s).",
         "Pontos trocados por ofertas; sem taxa de conversao fixa para dinheiro neste resumo."
@@ -181,8 +182,8 @@
       "source_urls": [
         "https://www.unibanco.pt/cartoes/cartao-de-credito/"
       ],
-      "checked_at": "2026-11-30T20:59:02.553196+00:00",
-      "last_success_at": "2026-11-30T20:59:02.553196+00:00",
+      "checked_at": "2026-12-07T21:34:00.558017+00:00",
+      "last_success_at": "2026-12-07T21:34:00.558017+00:00",
       "status": "ok",
       "source_changed": false,
       "benefits": [
@@ -204,8 +205,8 @@
       "source_urls": [
         "https://www.cetelem.pt/cartao-de-credito-black"
       ],
-      "checked_at": "2026-11-30T20:59:02.553196+00:00",
-      "last_success_at": "2026-11-30T20:59:02.553196+00:00",
+      "checked_at": "2026-12-07T21:34:00.558017+00:00",
+      "last_success_at": "2026-12-07T21:34:00.558017+00:00",
       "status": "ok",
       "source_changed": false,
       "benefits": [
@@ -222,7 +223,7 @@
         "https://help.revolut.com/en-PT/help/revpoints/what-is-revpoints/question-how-to-earn-revpoints/",
         "https://help.revolut.com/en-PT/help/revpoints/what-is-revpoints/question-how-can-i-redeem-my-revpoints/"
       ],
-      "checked_at": "2026-11-30T20:59:02.553196+00:00",
+      "checked_at": "2026-12-07T21:34:00.558017+00:00",
       "last_success_at": null,
       "status": "error",
       "source_changed": false,
@@ -237,7 +238,7 @@
       "source_urls": [
         "https://support.traderepublic.com/en-pt/3050-What-is-Saveback"
       ],
-      "checked_at": "2026-11-30T20:59:02.553196+00:00",
+      "checked_at": "2026-12-07T21:34:00.558017+00:00",
       "last_success_at": null,
       "status": "error",
       "source_changed": false,
@@ -252,9 +253,9 @@
       "source_urls": [
         "https://helpcentre.trading212.com/hc/en-us/articles/35948436017053-How-does-212-Card-cashback-work"
       ],
-      "checked_at": "2026-11-30T20:59:02.553196+00:00",
+      "checked_at": "2026-12-07T21:34:00.558017+00:00",
       "last_success_at": "2026-11-30T20:59:02.553196+00:00",
-      "status": "ok",
+      "status": "error",
       "source_changed": false,
       "benefits": [
         "Programa publicado: 1.5% ate 15 EUR/mes, apenas ate 2026-12-02.",
@@ -266,7 +267,8 @@
           "expires_on": "2026-12-02"
         }
       ],
-      "source_sha256": "220726ed330b04532d557d9fbc27730e489a650912bf9edd4f5e1c71940ff769"
+      "source_sha256": "220726ed330b04532d557d9fbc27730e489a650912bf9edd4f5e1c71940ff769",
+      "error": "Nao foi possivel consultar a fonte oficial."
     }
   ]
 }
